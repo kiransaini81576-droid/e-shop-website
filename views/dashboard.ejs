@@ -1,0 +1,172 @@
+<%- include("header")%>
+
+
+<div class="container my-5 min-vh-100">
+  <div class="row g-4">
+
+    <!-- Sidebar Tabs -->
+    <div class="col-md-3">
+      <div class="list-group" id="accountTabs" role="tablist">
+        <a class="list-group-item list-group-item-action active" 
+           id="dashboard-tab" 
+           data-bs-toggle="list" 
+           href="#dashboard" 
+           role="tab">
+          Dashboard
+        </a>
+
+        <a class="list-group-item list-group-item-action" 
+           id="orders-tab" 
+           data-bs-toggle="list" 
+           href="#orders" 
+           role="tab">
+          Orders
+        </a>
+
+        <a class="list-group-item list-group-item-action" 
+           id="wishlist-tab" 
+           data-bs-toggle="list" 
+           href="#wishlist" 
+           role="tab">
+          Wishlist
+        </a>
+
+        <a class="list-group-item list-group-item-action" 
+           id="account-tab" 
+           data-bs-toggle="list" 
+           href="#accountDetails" 
+           role="tab">
+          Account Details
+        </a>
+
+        <a class="list-group-item list-group-item-action" 
+           id="address-tab" 
+           data-bs-toggle="list" 
+           href="#addresses" 
+           role="tab">
+          Addresses
+        </a>
+
+        <a class="list-group-item list-group-item-action" href="#">
+          Logout
+        </a>
+      </div>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="col-md-9">
+      <div class="tab-content" id="accountTabsContent">
+
+        <!-- Dashboard Tab -->
+        <div class="tab-pane fade show active" id="dashboard" role="tabpanel">
+          <div class="card p-4">
+            <h3 class="fw-bold mb-3">My Dashboard</h3>
+
+            <div class="row text-center g-3">
+              <div class="col-md-4">
+                <div class="card p-3">
+                  <h5>Total Orders</h5>
+                  <p class="fs-4 fw-bold">12</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="card p-3">
+                  <h5>Pending Orders</h5>
+                  <p class="fs-4 fw-bold">3</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="card p-3">
+                  <h5>Wishlist</h5>
+                  <p class="fs-4 fw-bold">8</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Orders Tab -->
+        <div class="tab-pane fade" id="orders" role="tabpanel">
+          <div class="card p-4">
+            <h4 class="fw-bold">My Orders</h4>
+            <table class="table table-bordered mt-3">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Date</th>
+                  <th>Status</th>
+                  <th>Total</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1024</td>
+                  <td>2025-01-14</td>
+                  <td><span class="badge bg-success">Completed</span></td>
+                  <td>$120.00</td>
+                  <td><button class="btn btn-sm btn-primary">View</button></td>
+                </tr>
+                <tr>
+                  <td>1023</td>
+                  <td>2025-01-10</td>
+                  <td><span class="badge bg-warning">Pending</span></td>
+                  <td>$75.00</td>
+                  <td><button class="btn btn-sm btn-primary">View</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Wishlist Tab -->
+        <div class="tab-pane fade" id="wishlist" role="tabpanel">
+          <div class="card p-4">
+            <h4 class="fw-bold">Wishlist</h4>
+            <p>No items in your wishlist yet.</p>
+          </div>
+        </div>
+
+        <!-- Account Details Tab -->
+        <div class="tab-pane fade" id="accountDetails" role="tabpanel">
+          <div class="card p-4">
+            <h4 class="fw-bold">Account Details</h4>
+
+            <form class="mt-3">
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" value="John Doe">
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" value="john@example.com">
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control">
+              </div>
+
+              <button class="btn btn-primary">Save Changes</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Addresses Tab -->
+        <div class="tab-pane fade" id="addresses" role="tabpanel">
+          <div class="card p-4">
+            <h4 class="fw-bold">Saved Addresses</h4>
+            <p>You have not added any addresses yet.</p>
+            <button class="btn btn-primary">Add New Address</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+<%- include("Footer")%>

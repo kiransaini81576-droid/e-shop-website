@@ -1,0 +1,79 @@
+<%- include("header")%>
+
+<div class="container mt-5 mb-0">
+    <div class="row justify-content-center py-5">
+        <div class="col-md-4">
+
+            <!-- LOGIN CARD -->
+            <div id="login-card">
+                <h3 class="text-center mb-3">Login</h3>
+                <form action="/loginuser" method="post">
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="text" class="form-control"  name="username"placeholder="Enter email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" name="password" placeholder="Enter password">
+                    </div>
+
+                    <button class="btn btn-primary w-100">Login</button>
+
+                    <p class="text-center mt-3">
+                        Don't have an account?
+                        <a href="#" onclick="showSignup()">Signup Now</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- SIGNUP CARD (HIDDEN BY DEFAULT) -->
+            <div id="signup-card" style="display: none;">
+                <h3 class="text-center mb-3">Signup</h3>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter full name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" placeholder="Create password">
+                    </div>
+
+                    <button class="btn btn-success w-100">Create Account</button>
+
+                    <p class="text-center mt-3">
+                        Already have an account?
+                        <a href="#" onclick="showLogin()">Login</a>
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript Toggle -->
+<script>
+function showSignup() {
+    document.getElementById("login-card").style.display = "none";
+    document.getElementById("signup-card").style.display = "block";
+}
+
+function showLogin() {
+    document.getElementById("signup-card").style.display = "none";
+    document.getElementById("login-card").style.display = "block";
+}
+</script>
+
+
+
+
+
+<%- include("footer")%>

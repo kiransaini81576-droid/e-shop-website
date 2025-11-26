@@ -1,0 +1,28 @@
+
+<%- include("header")%>
+
+<h1 class="fw-bolder text-center my-5"> Products</h1>
+
+<div class="container">
+    <div class="row">
+
+        <% products.map((item)=>{%> 
+        <div class="col-lg-4">
+          <a href="/product/<%=item.id%>">
+            <div class="card" style="width: 18rem;">
+  <img src="<%=item.thumbnail%>" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><%=item.title%></h5>
+    <p class="card-text"><%=item.description.slice(0,80)%> ...</p>
+    <a href="#" class="btn btn-primary">Buy</a>
+    <a href="#" class="btn btn-dark"> ADD TO CART</a>
+  </div>
+</div>
+</a>
+        </div>
+        <%})%> 
+        
+    </div>
+</div>
+
+<%- include("Footer")%>

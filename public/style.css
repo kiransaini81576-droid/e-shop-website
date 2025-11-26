@@ -1,0 +1,8 @@
+.sliderimg{
+    height:600px ;
+    object-fit: cover;
+}
+a{
+    text-decoration: none;
+    color:black;
+}

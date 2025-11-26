@@ -1,0 +1,44 @@
+<%- include("header")%>
+
+<div class="container my-5">
+  <div class="row g-4">
+    
+    <!-- Product Image -->
+    <div class="col-md-5">
+      <div class="card">
+        <img src="<%= product.thumbnail%>" class="card-img-top" alt="Product Image">
+      </div>
+    </div>
+
+    <!-- Product Details -->
+    <div class="col-md-7">
+      <h2 class="fw-bold"><%=product.title%></h2>
+      <p class="text-muted">SKU: 123456</p>
+
+      <h3 class="text-primary">$<%=product.price%></h3>
+
+      <p>
+       <%=product.discription%>
+      </p>
+
+      <div class="mb-3">
+        <label class="form-label">Quantity</label>
+        <input type="number" class="form-control w-25" value="1" min="1">
+      </div>
+
+      <button class="btn btn-primary btn-lg me-2">Add to Cart</button>
+      <button class="btn btn-outline-secondary btn-lg">Buy Now</button>
+
+      <hr class="my-4">
+
+      <h5>Product Details</h5>
+      <ul class="list-group">
+        <li class="list-group-item">Feature 1</li>
+        <li class="list-group-item">Feature 2</li>
+        <li class="list-group-item">Feature 3</li>
+      </ul>
+    </div>
+    
+  </div>
+</div>
+<%- include("Footer")%>
